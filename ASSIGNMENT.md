@@ -51,7 +51,4 @@ graph TD
 - **CustomUserDetailsService**: truy xuất user/roles từ database.
 - **PasswordEncoder (BCrypt)**: so khớp mật khẩu nhập với hash lưu trữ.
 
----
-
-Nếu bạn muốn, mình có thể bổ sung phần cấu hình Spring Security mẫu (Java Config) và ví dụ entity `User`/`Role` để hoàn thiện bài nộp.
 
